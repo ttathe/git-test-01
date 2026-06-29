@@ -1,9 +1,3 @@
 class GitTest {
-    constructor(){
-
-    }
-    getData(){
-        
-    }
 
 }
